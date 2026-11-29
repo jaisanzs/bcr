@@ -235,7 +235,7 @@ nav {
     height: 100vh;
     /* Push down past fixed header (80px) + fixed banner (~55px) */
     padding-top: 135px;
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/workingpic.jpeg) no-repeat center center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/couchafter.jpg) no-repeat center center/cover;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -493,7 +493,8 @@ section {
     direction: rtl;
 }
 
-.service-category.reverse .service-content {
+/* Swap the columns only; keep text inside them left-to-right */
+.service-category.reverse > * {
     direction: ltr;
 }
 
@@ -1729,3 +1730,8 @@ footer {
 .service-more { display: inline-block; margin-left: 12px; color: var(--blue); text-decoration: underline; font-weight: 600; }
 .service-info h2 a, .service-content h3 a { color: inherit; text-decoration: none; }
 .service-info h2 a:hover, .service-content h3 a:hover { text-decoration: underline; }
+
+/* Review page call-to-action buttons on the dark panel */
+.leave-review-cta .btn { background: #fff; color: var(--blue); border: 2px solid #fff; }
+.leave-review-cta .btn.outline { background: transparent; color: #fff; border: 2px solid #fff; }
+.leave-review-cta .btn.outline:hover { background: rgba(255,255,255,0.12); }
