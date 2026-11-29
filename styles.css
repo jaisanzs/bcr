@@ -1687,3 +1687,31 @@ footer {
 .faq-item summary::after { content: "+"; font-size: 1.5rem; line-height: 1; }
 .faq-item[open] summary::after { content: "\2212"; }
 .faq-item p { margin-top: 12px; line-height: 1.7; }
+
+/* Sticky Call / Text bar (phones only) */
+.mobile-cta-bar { display: none; }
+@media (max-width: 768px) {
+    .mobile-cta-bar {
+        display: flex;
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 1001;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.15);
+    }
+    .mobile-cta-bar a {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 15px 10px calc(15px + env(safe-area-inset-bottom));
+        font-weight: 600;
+        font-size: 1.05rem;
+        text-decoration: none;
+        color: #fff;
+    }
+    .mobile-cta-bar .cta-call { background: #27ae60; }
+    .mobile-cta-bar .cta-text { background: var(--blue); }
+    body.has-cta-bar { padding-bottom: 64px; }
+}
+.optional-note { font-weight: 400; color: #777; font-size: 0.9em; }

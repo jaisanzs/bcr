@@ -7,7 +7,7 @@
     <meta name="description" content="Contact Blue Cliff Revival for leather repair services in Woodbridge, VA. Get a free quote for furniture, car seat, and upholstery repairs.">
     <title>Contact Us | Blue Cliff Revival - Leather Repair Specialists</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="https://bluecliffrevival.com/styles.css?v=2.0">
+    <link rel="stylesheet" href="https://bluecliffrevival.com/styles.css?v=2.1">
     <!-- Add favicon -->
     <link rel="icon" href="images/favicon.svg?v=3" type="image/svg+xml">
     <link rel="icon" href="images/favicon-32.png?v=3" type="image/png" sizes="32x32">
@@ -43,6 +43,7 @@
                     <li><a href="services/">Services</a></li>
                     <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contact.html" class="active">Contact</a></li>
                 </ul>
             </nav>
@@ -69,10 +70,22 @@
                             </div>
                             <h3>Call Us</h3>
                             <p>Speak directly with our team</p>
-                            <a href="tel:2407286033" class="contact-button phone-button">
+                            <a href="tel:+12407286033" class="contact-button phone-button">
                                 <i class="fas fa-phone"></i> (240) 728-6033
                             </a>
                             <p class="hours-note">Available Mon-Fri: 9AM-6PM, Sat: 10AM-4PM</p>
+                        </div>
+
+                        <div class="contact-option">
+                            <div class="icon-circle">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <h3>Text a Photo</h3>
+                            <p>The quickest way to get a quote</p>
+                            <a href="sms:+12407286033" class="contact-button phone-button">
+                                <i class="fas fa-comment"></i> Text (240) 728-6033
+                            </a>
+                            <p class="hours-note">Send a couple of photos and what's wrong</p>
                         </div>
                         
                         <div class="contact-option">
@@ -121,7 +134,7 @@
                 
                 <div class="contact-form-container">
                     <h2>Get a Free Quote</h2>
-                    <p class="form-intro">Please provide details about your repair needs, and we'll get back to you quickly with a free estimate.</p>
+                    <p class="form-intro">Tell us what needs fixing and we'll get back to you with a free estimate. Faster option: <a href="sms:+12407286033">text a photo</a> to (240) 728-6033.</p>
                     
                     <form action="https://formspree.io/f/mqapyaev" method="POST" id="contactForm" class="enhanced-form">
                         <!-- Spam trap: hidden from people, bots fill it in and Formspree drops the submission -->
@@ -136,8 +149,8 @@
                         
                         <div class="form-row">
                             <div class="form-group">
-                                <label for="email">Email <span class="required">*</span></label>
-                                <input type="email" id="email" name="email" class="form-control" required>
+                                <label for="email">Email <span class="optional-note">(optional)</span></label>
+                                <input type="email" id="email" name="email" class="form-control">
                             </div>
                             
                             <div class="form-group">
@@ -152,6 +165,7 @@
                                 <option value="" disabled selected>Select a service...</option>
                                 <option value="Furniture Repair">Furniture Repair</option>
                                 <option value="Car Seat Repair">Car Seat Repair</option>
+                                <option value="Boat Seat Repair">Boat Seat Repair</option>
                                 <option value="Color Restoration">Color Restoration</option>
                                 <option value="Upholstery">Upholstery</option>
                                 <option value="Other">Other (Please specify)</option>
@@ -159,22 +173,10 @@
                         </div>
                         
                         <div class="form-group">
-                            <label for="message">Message <span class="required">*</span></label>
-                            <textarea id="message" name="message" class="form-control" required placeholder="Please describe your repair needs, including the type of item, the nature of the damage, and any other relevant details."></textarea>
+                            <label for="message">What needs fixing? <span class="required">*</span></label>
+                            <textarea id="message" name="message" class="form-control" required placeholder="For example: tear on the driver's seat of a 2018 Lexus, or cat scratches on a brown leather sofa."></textarea>
                         </div>
                         
-                        <div class="form-group">
-                            <label>Photo Requirement <span class="required">*</span></label>
-                            <p class="form-help">Since our form doesn't support direct photo uploads, please agree to one of the following options:</p>
-                            <div class="checkbox-group">
-                                <input type="radio" id="photoEmail" name="photoOption" value="Will email photos" required>
-                                <label for="photoEmail">I will email photos to bluecliffrevival@gmail.com</label>
-                            </div>
-                            <div class="checkbox-group">
-                                <input type="radio" id="photoText" name="photoOption" value="Will text photos" required>
-                                <label for="photoText">I will text photos to (240) 728-6033</label>
-                            </div>
-                        </div>
                         
                         <div class="form-group">
                             <div class="checkbox-group">
@@ -183,18 +185,11 @@
                             </div>
                         </div>
                         
-                        <div class="form-group consent-box">
-                            <div class="checkbox-group required-checkbox">
-                                <input type="checkbox" id="consent" name="consent" value="yes" required>
-                                <label for="consent">I consent to being contacted about my inquiry <span class="required">*</span></label>
-                            </div>
-                        </div>
-                        
-                        <button type="submit" class="btn submit-button">
+<button type="submit" class="btn submit-button">
                             <i class="far fa-paper-plane"></i> Send Message
                         </button>
                         
-                        <p class="form-note">We respect your privacy. Your information will never be shared with third parties.</p>
+                        <p class="form-note">Photos help us quote faster. After you send this, text them to <a href="sms:+12407286033">(240) 728-6033</a> or email <a href="mailto:bluecliffrevival@gmail.com">bluecliffrevival@gmail.com</a>. We never share your information.</p>
                     </form>
                 </div>
             </div>
@@ -259,6 +254,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=0.4" defer></script>
+    <script src="script.js?v=0.5" defer></script>
 </body>
 </html>

@@ -438,10 +438,23 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// Count taps on any phone link as a Contact conversion (Google Ads)
+// Count taps on any call or text link as a Contact conversion (Google Ads)
 document.addEventListener('click', function(e) {
-    var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+    var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
     if (link && typeof gtag === 'function') {
         gtag('event', 'conversion', {'send_to': 'AW-16965823802/6xh-CIKbgssaELra95k_'});
     }
 });
+
+// Sticky Call / Text bar on phones (skipped on the thanks page)
+(function() {
+    if (document.body && document.body.classList.contains('no-cta-bar')) return;
+    if (/thanks(\.html)?$/.test(location.pathname)) return;
+    var bar = document.createElement('div');
+    bar.className = 'mobile-cta-bar';
+    bar.innerHTML =
+        '<a href="tel:+12407286033" class="cta-call"><i class="fas fa-phone"></i> Call</a>' +
+        '<a href="sms:+12407286033" class="cta-text"><i class="fas fa-camera"></i> Text a photo</a>';
+    document.body.appendChild(bar);
+    document.body.classList.add('has-cta-bar');
+})();
