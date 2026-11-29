@@ -4,7 +4,8 @@ Static site for bluecliffrevival.com, Jaisan's dad's (Zhanat Beishenov) leather 
 
 ## The business
 
-- Does: leather and vinyl furniture repair (sofas, recliners, chairs), car seats and car interior pieces, boat seats, some fabric reupholstery. Can take dealer and commercial jobs but doesn't have any yet.
+- Does: leather and vinyl furniture repair (sofas, recliners, chairs), car seats and car interior pieces, some fabric reupholstery. Boat seats are rare, so there's no boat page; don't feature them. Can take dealer and commercial jobs but doesn't have any yet.
+- Owner goes by Zhanat or John (reviews mention both).
 - Doesn't do: clothing, jackets, bags, purses, shoes, wood refinishing. Never add copy or keywords that suggest these.
 - Started 2024/2025. No written warranty. No public prices (every job varies), so pages say "free photo quote" instead.
 - Phone (240) 728-6033 takes calls and texts; most customers call first. Email bluecliffrevival@gmail.com.
@@ -16,8 +17,9 @@ Static site for bluecliffrevival.com, Jaisan's dad's (Zhanat Beishenov) leather 
 - Plain HTML/CSS/JS, no build step. Cloudflare Pages deploys every push to `main` within a couple of minutes and serves clean URLs (`/about` for `about.html`).
 - Every file in the repo is publicly served. `_redirects` hides `CLAUDE.md` and `docs/`. Never commit customer names, lead details, or anything private.
 - Quote form: Formspree form `mqapyaev` in `contact.html`, posts then redirects to `thanks.html`.
-- Google Ads tag `AW-16965823802`. The "Contact" conversion must fire only on `thanks.html` and on `tel:` link taps, never on page load. (It used to fire on every page and wrecked the bidding data.)
+- Google Ads tag `AW-16965823802`. The "Contact" conversion must fire only on `thanks.html` and on `tel:`/`sms:` link taps, never on page load. (It used to fire on every page and wrecked the bidding data.)
 - `services/index.html` lives one folder down, so its links need `../`. Root pages must not use `../`.
+- Service pages live in `services/` (leather-furniture-repair, car-seat-repair, upholstery). A sticky Call / Text bar on phones is injected by `script.js`.
 - SEO basics already in place: LocalBusiness JSON-LD on the homepage, canonical tags with clean URLs, `sitemap.xml`, `robots.txt`. Update `sitemap.xml` and add a canonical tag when you add a page.
 - Keep images under ~300 KB (max 1600px, JPEG q80, EXIF stripped) and use `loading="lazy"` on everything except the logo.
 
