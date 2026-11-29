@@ -1715,3 +1715,6 @@ footer {
     body.has-cta-bar { padding-bottom: 64px; }
 }
 .optional-note { font-weight: 400; color: #777; font-size: 0.9em; }
+.hero-proof { margin-top: 18px; font-size: 0.95rem; opacity: 0.95; }
+.hero-proof a { color: #fff; text-decoration: underline; }
+.reviews-source { text-align: center; margin: 0 auto 30px; max-width: 700px; }
