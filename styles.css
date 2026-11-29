@@ -1718,3 +1718,14 @@ footer {
 .hero-proof { margin-top: 18px; font-size: 0.95rem; opacity: 0.95; }
 .hero-proof a { color: #fff; text-decoration: underline; }
 .reviews-source { text-align: center; margin: 0 auto 30px; max-width: 700px; }
+
+/* Service pages */
+.page-hero-btns { justify-content: center; margin-top: 24px; }
+.page-hero-btns .btn { background: #fff; color: var(--blue); }
+.how-it-works { padding: 60px 0; background: var(--cream); }
+.steps { max-width: 760px; margin: 0 auto; padding-left: 22px; display: grid; gap: 16px; font-size: 1.05rem; line-height: 1.7; }
+.steps a, .related-services a, .reviews-source a { color: var(--blue); text-decoration: underline; }
+.related-services { margin-top: 30px; }
+.service-more { display: inline-block; margin-left: 12px; color: var(--blue); text-decoration: underline; font-weight: 600; }
+.service-info h2 a, .service-content h3 a { color: inherit; text-decoration: none; }
+.service-info h2 a:hover, .service-content h3 a:hover { text-decoration: underline; }
