@@ -1310,6 +1310,29 @@ textarea.form-control {
     margin-bottom: 20px;
 }
 
+.photo-callout {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--cream);
+    border-left: 4px solid var(--blue);
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+}
+
+.photo-callout i {
+    color: var(--blue);
+    font-size: 1.3rem;
+    margin-top: 2px;
+}
+
+.photo-callout p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
 .form-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
