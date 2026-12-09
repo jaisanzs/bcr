@@ -1758,3 +1758,67 @@ footer {
 .leave-review-cta .btn { background: #fff; color: var(--blue); border: 2px solid #fff; }
 .leave-review-cta .btn.outline { background: transparent; color: #fff; border: 2px solid #fff; }
 .leave-review-cta .btn.outline:hover { background: rgba(255,255,255,0.12); }
+
+/* ================================
+   HOME HERO ON PHONES (Dec 2026)
+   Shorter hero, a photo that fits a tall screen, and no duplicate
+   Call/Text buttons since the sticky bar already has them.
+================================ */
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        min-height: 78vh;
+        min-height: 78svh;
+        padding: 110px 0 48px;
+        background: linear-gradient(rgba(20, 28, 36, 0.55), rgba(20, 28, 36, 0.8)), url(images/workingpic.jpeg) no-repeat center 35%/cover;
+    }
+    .hero-content { padding: 0 24px; }
+    .hero h1, .hero-content h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 14px;
+    }
+    .hero p {
+        font-size: 1.05rem;
+        line-height: 1.5;
+        margin-bottom: 0;
+    }
+    .hero-btns { display: none; }
+    .hero .hero-proof {
+        margin-top: 22px;
+        font-size: 0.95rem;
+    }
+    .hero-proof .hide-mobile { display: none; }
+}
+
+/* ================================
+   CONTACT PAGE COLUMNS
+   Grid columns could grow wider than the screen on iPhone Safari
+   (form fields set their own minimum width), pushing the cards
+   off-center. Let every column shrink to fit.
+================================ */
+.contact-methods { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+.contact-methods > *,
+.contact-options,
+.contact-option,
+.business-hours-card,
+.contact-form-container { min-width: 0; box-sizing: border-box; }
+.contact-form-container .form-control { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; font-family: inherit; }
+
+@media (max-width: 900px) {
+    .contact-methods {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
+        gap: 24px;
+    }
+    .contact-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .contact-option,
+    .business-hours-card,
+    .contact-form-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+    .form-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .contact-button { max-width: 100%; overflow-wrap: anywhere; }
+}
