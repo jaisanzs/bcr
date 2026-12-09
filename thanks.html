@@ -21,6 +21,26 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'AW-16965823802');
+      // Website call tracking: Google shows ad visitors a forwarding number and counts calls of 60s+.
+      // The callback swaps the number on call links only (texts keep the real number).
+      gtag('config', 'AW-16965823802/IYzxCIzK5cgdELra95k_', {
+        'phone_conversion_number': '(240) 728-6033',
+        'phone_conversion_callback': function (formatted, mobile) {
+          var swap = function () {
+            var digits = String(mobile || formatted).replace(/[^0-9+]/g, '');
+            document.querySelectorAll('a[href^="tel:"]').forEach(function (a) { a.href = 'tel:' + digits; });
+            // Only the number inside call links changes; "text us at" copy keeps the real number.
+            var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            var node;
+            while ((node = walker.nextNode())) {
+              if (node.nodeValue.indexOf('(240) 728-6033') !== -1 && node.parentElement.closest('a[href^="tel:"]')) {
+                node.nodeValue = node.nodeValue.split('(240) 728-6033').join(formatted);
+              }
+            }
+          };
+          if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', swap); } else { swap(); }
+        }
+      });
     </script>
     <!-- Contact conversion: fires only after a quote form is actually submitted -->
     <script>
