@@ -1822,3 +1822,15 @@ footer {
     .form-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
     .contact-button { max-width: 100%; overflow-wrap: anywhere; }
 }
+
+/* Phone menu: the current page's link was navy on the navy menu, so it vanished */
+@media (max-width: 992px) {
+    .nav-links a,
+    .nav-links a:link,
+    .nav-links a:visited,
+    .nav-links a:hover,
+    .nav-links a:focus,
+    .nav-links a:active,
+    .nav-links a.active { color: #fff !important; }
+    .nav-links a.active::after { background-color: #fff; }
+}

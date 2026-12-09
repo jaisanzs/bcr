@@ -7,7 +7,9 @@ document.addEventListener('DOMContentLoaded', function() {
         mobileMenuBtn.setAttribute('aria-expanded', 'false');
         mobileMenuBtn.setAttribute('aria-label', 'Toggle navigation menu');
         
-        mobileMenuBtn.addEventListener('click', function() {
+        mobileMenuBtn.addEventListener('click', function(e) {
+            // Stop this tap from reaching the "click outside closes the menu" handler below
+            e.stopPropagation();
             const isExpanded = navLinks.classList.contains('active');
             navLinks.classList.toggle('active');
             mobileMenuBtn.innerHTML = isExpanded ? 
