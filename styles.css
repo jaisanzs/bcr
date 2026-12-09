@@ -1834,3 +1834,42 @@ footer {
     .nav-links a.active { color: #fff !important; }
     .nav-links a.active::after { background-color: #fff; }
 }
+
+/* ================================
+   INNER PAGE HEADERS (Dec 2026)
+   The notice banner is gone, so the header is just 80px tall, and
+   service-hero-bg.jpg never existed (the header showed as flat gray).
+   Phones also got a 45px title that filled the whole screen.
+================================ */
+.page-hero {
+    margin-top: 80px;
+    background: linear-gradient(135deg, #23313e 0%, #2f4254 100%);
+    padding: 80px 0 64px;
+}
+.page-hero .container { padding-left: 24px; padding-right: 24px; }
+@media (max-width: 768px) {
+    .page-hero { padding: 40px 0 36px; }
+    .page-hero h1 {
+        font-size: 1.75rem;
+        line-height: 1.25;
+        margin-bottom: 12px;
+    }
+    .page-hero p { font-size: 1rem; line-height: 1.55; }
+    .page-hero-btns { margin-top: 18px; }
+}
+
+/* Same iPhone Safari fix as the contact page, for every grid on the site:
+   let grid items shrink so nothing gets pushed off-center */
+.about-story > *, .approach-grid > *, .featured-reviews-grid > *, .footer-content > *,
+.hours-grid > *, .reviews-grid > *, .service-category > *, .services-grid > *,
+.steps > *, .gallery-grid > * { min-width: 0; }
+img { max-width: 100%; }
+
+/* Services overview: centered closing call-to-action, tighter spacing on phones */
+.service-cta-section { text-align: center; }
+@media (max-width: 768px) {
+    .services-list { padding-top: 40px; padding-bottom: 20px; }
+    .service-category { gap: 20px; margin-bottom: 44px; }
+    .cta-content h2 { font-size: 1.7rem; line-height: 1.25; }
+    .cta-buttons { flex-direction: column; gap: 12px; }
+}
